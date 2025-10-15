@@ -1,0 +1,36 @@
+.floatleft {
+    float: left;
+}
+
+.floatright {
+    float: right;
+}
+
+.nofloat {
+    clear: both;
+}
+
+.table, .table td {
+    border: 2px solid gray;
+}
+
+.header {
+    color: darkgreen;
+}
+
+.subheader {
+    color: midnightblue;
+}
+
+#copyright {
+    font-size: x-small;
+    font-variant: small-caps;
+}
+
+body {
+    background: rgb(165,250,213);
+}
+
+p, h1, h2, table, ul, ol, img {
+    margin: 10px;
+}
